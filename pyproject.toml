@@ -1,0 +1,13 @@
+[project]
+name = "review-monitor"
+version = "1.0.0"
+description = "Watch App Store reviews, flag the ones that need a human, alert Slack, publish a report."
+requires-python = ">=3.11"
+dependencies = []  # standard library only
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

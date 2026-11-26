@@ -1,0 +1,34 @@
+# Which apps to watch, and what counts as "needs attention".
+# Change anything here without touching code. App ids are the number in the
+# App Store URL, e.g. apps.apple.com/us/app/notion/id1232780281.
+
+[[apps]]
+id = "1232780281"
+name = "Notion"
+country = "us"
+
+[[apps]]
+id = "618783545"
+name = "Slack"
+country = "us"
+
+[[apps]]
+id = "461504587"
+name = "Trello"
+country = "us"
+
+[[apps]]
+id = "489969512"
+name = "Asana"
+country = "us"
+
+[fetch]
+pages = 2   # 50 reviews per page, newest first; Apple serves up to 10
+
+[alerts]
+max_rating = 2           # every 1-2 star review is flagged
+keyword_max_rating = 3   # watch-words also flag 3-star reviews
+keywords = ["refund", "cancel", "crash", "crashes", "data loss", "lost", "login", "sync", "bug", "slow", "subscription"]
+
+[report]
+url = "https://trippyash.github.io/review-monitor/"

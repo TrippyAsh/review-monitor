@@ -1,0 +1,15 @@
+# Offline demo: fictional apps whose reviews live in sample_data/feeds.json.
+#   python -m review_monitor --config sample_data/config.sample.toml --data demo/reviews.jsonl run --sample sample_data/feeds.json --alert-backlog --dry-run
+
+[[apps]]
+id = "100000001"
+name = "Acme Notes"
+
+[[apps]]
+id = "100000002"
+name = "Acme Tasks"
+
+[alerts]
+max_rating = 2
+keyword_max_rating = 3
+keywords = ["refund", "crash", "crashes", "lost", "login", "sync", "bug"]
